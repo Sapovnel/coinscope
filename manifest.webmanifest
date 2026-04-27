@@ -1,0 +1,20 @@
+{
+  "name": "Coinscope · Crypto Tracker",
+  "short_name": "Coinscope",
+  "description": "Live crypto market data, portfolio tracking, price alerts, DCA simulator, and market heatmap.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "orientation": "any",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
