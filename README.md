@@ -4,7 +4,7 @@ colorFrom: green
 colorTo: indigo
 sdk: static
 pinned: false
-short_description: Live crypto market tracker, portfolio, alerts, and DCA simulator
+short_description: Live crypto tracker with portfolio, alerts, DCA sim
 ---
 
 # Coinscope
